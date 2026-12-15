@@ -21,15 +21,16 @@ a{color:#1D5BD8}a:hover{color:#1648AE}
 <div style="display:flex;align-items:center;gap:10px"><div class="ic" style="background:#D32F2F;color:#FFFFFF"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.5-9-9a5 5 0 019-3 5 5 0 019 3c-2 4.5-9 9-9 9z"/></svg></div><div style="font-size:22px;font-weight:700">CareBridge</div></div>
 <div><h1 style="margin:0;font-size:28px;line-height:36px;font-weight:700">Your medical records, wherever you are.</h1><p class="mu" style="margin:8px 0 0;font-size:15px;line-height:22px">Share your history safely with any partner hospital, in the doctor's language.</p></div>
 <div style="display:flex;gap:8px" role="group" aria-label="I am a">
-<button type="button" style="flex:1;min-height:48px;border-radius:12px;font:inherit;font-weight:600;cursor:pointer;background:{{pBg}};color:{{pFg}};border:{{pBd}}">I'm a patient</button>
-<button type="button" style="flex:1;min-height:48px;border-radius:12px;font:inherit;font-weight:600;cursor:pointer;background:{{dBg}};color:{{dFg}};border:{{dBd}}">I'm a doctor</button>
+<button type="button" style="flex:1;min-height:48px;border-radius:12px;font:inherit;font-weight:600;cursor:pointer;background:#1D5BD8;color:#FFFFFF;border:1px solid #1D5BD8" id="rp">I'm a patient</button>
+<button type="button" style="flex:1;min-height:48px;border-radius:12px;font:inherit;font-weight:600;cursor:pointer;background:#FFFFFF;color:#1D5BD8;border:1px solid #C9D6F2" id="rd">I'm a doctor</button>
 </div>
-<label style="display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:13px">{{idLabel}}<input type="text" value="{{idValue}}" style="height:48px;border:1px solid #C9D2E0;border-radius:12px;padding:0 14px;font:inherit;font-weight:400;font-size:15px"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:13px"><span id="idl">Email or CareBridge ID</span><input id="idv" type="text" value="aditya.pratama@mail.com" style="height:48px;border:1px solid #C9D2E0;border-radius:12px;padding:0 14px;font:inherit;font-weight:400;font-size:15px"></label>
 <label style="display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:13px">Password<input type="password" value="password" style="height:48px;border:1px solid #C9D2E0;border-radius:12px;padding:0 14px;font:inherit;font-weight:400;font-size:15px"></label>
 
 
+<a id="go" class="bt" href="S02-Patient-home.html">Log in</a>
 <p class="mu" style="margin:0;text-align:center">A 6-digit code is sent to your phone after login (2-step verification).</p>
 </div>
 <p class="mu" style="margin:0 0 24px;text-align:center;font-size:12px">Partner hospital: Sunway Medical Centre</p>
 </div>
-</div><p style="position:fixed;bottom:8px;left:8px;font:12px sans-serif"><a href="index.html">All screens</a></p></body></html>
+</div><p style="position:fixed;bottom:8px;left:8px;font:12px sans-serif"><a href="index.html">All screens</a></p><script>(function(){var p=document.getElementById('rp'),d=document.getElementById('rd'),go=document.getElementById('go'),l=document.getElementById('idl'),v=document.getElementById('idv');function set(doc){p.style.background=doc?'#FFFFFF':'#1D5BD8';p.style.color=doc?'#1D5BD8':'#FFFFFF';p.style.borderColor=doc?'#C9D6F2':'#1D5BD8';d.style.background=doc?'#1D5BD8':'#FFFFFF';d.style.color=doc?'#FFFFFF':'#1D5BD8';d.style.borderColor=doc?'#1D5BD8':'#C9D6F2';l.textContent=doc?'Staff ID (Sunway Medical Centre)':'Email or CareBridge ID';v.value=doc?'SMC-ER-0412':'aditya.pratama@mail.com';go.href=doc?'S11-Doctor-home.html':'S02-Patient-home.html';}p.addEventListener('click',function(){set(false)});d.addEventListener('click',function(){set(true)});})();</script></body></html>
